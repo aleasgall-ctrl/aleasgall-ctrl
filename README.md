@@ -1,16 +1,21 @@
-## Hi there 👋
+# Oles · Infrastructure & DevOps
 
-<!--
-**aleasgall-ctrl/aleasgall-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Systems Administrator · DevOps Engineer · Network Architect**
 
-Here are some ideas to get you started:
+I build and operate infrastructure for distributed retail and manufacturing. My work spans branch connectivity, Windows and Linux services, monitoring, and recovery. I use automation to give operations teams a consistent way to diagnose incidents and restore services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What I built or operated |
+| --- | --- |
+| **Unified monitoring portal** | Brought device, store, and incident views into one internal portal. Added incident history, filters, and Excel exports for operational reporting. |
+| **Alerting and incident workflows** | Integrated monitoring events with Telegram delivery and added deduplication to reduce repeated alerts. Verified that both problem and recovery notifications reach the channel. |
+| **Hermes infrastructure assistant** | Extended a self-hosted agent with infrastructure skills, monitoring integrations, and diagnostic workflows for Linux, Windows, and network devices. |
+| **BAF, SQL Server, and RDS** | Operated a clustered SQL Server environment, supported application and terminal services, and prepared isolated BAF and SQL test environments. |
+| **Branch networks and remote access** | Designed MikroTik VLAN, Wi-Fi, and routing setups. Rolled out an IT-only WireGuard pilot and diagnosed connectivity across offices and stores. |
+
+## Tooling
+
+- **Infrastructure** · Windows Server, Active Directory, RDS, SQL Server, Ubuntu, VMware ESXi, Proxmox
+- **Networking** · MikroTik RouterOS, VLANs, CAPsMAN, WireGuard, Wireshark
+- **Monitoring and automation** · Zabbix, Prometheus, Grafana, Alertmanager, Wazuh, Graylog, Python, PowerShell, Bash, Git, systemd
