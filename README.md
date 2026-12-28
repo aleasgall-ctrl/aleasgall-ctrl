@@ -19,3 +19,9 @@ I build and operate infrastructure for distributed retail and manufacturing. My 
 - **Infrastructure** · Windows Server, Active Directory, RDS, SQL Server, Ubuntu, VMware ESXi, Proxmox
 - **Networking** · MikroTik RouterOS, VLANs, CAPsMAN, WireGuard, Wireshark
 - **Monitoring and automation** · Zabbix, Prometheus, Grafana, Alertmanager, Wazuh, Graylog, Python, PowerShell, Bash, Git, systemd
+
+## Public AI Infrastructure & AIOps portfolio
+
+[**View Hermes integration, NOC, monitoring and incident-management demos**](aiops-portfolio/)
+
+Includes a synthetic browser demo, architecture notes, runnable Python examples and tests. No production data, internal code, credentials or configurations are included.

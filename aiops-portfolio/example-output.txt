@@ -1,0 +1,14 @@
+SYNTHETIC INCIDENT LAB
+collector-a accepted
+collector-b accepted
+collector-c accepted
+firing notifications: 1
+duplicate: duplicate
+before recovery settles: UNKNOWN
+after stability window: UP
+notices: ['FIRING', 'RECOVERED']
+
+SYNTHETIC AGENT RUNBOOK
+diagnose: service stopped: propose restart
+without approval: approval required; no change
+with approval: verified healthy
