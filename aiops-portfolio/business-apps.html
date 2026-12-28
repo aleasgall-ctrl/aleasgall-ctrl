@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oles — Business automation & edge audio demos</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101d24;color:#eaf2f0;font:16px/1.55 system-ui,sans-serif}header{border-bottom:1px solid #355052;background:#101d24e8;position:sticky;top:0;z-index:3;backdrop-filter:blur(16px)}nav{max-width:1120px;margin:auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}nav strong{font-size:21px;letter-spacing:-.04em}nav a{color:#75dec3}a{color:#75dec3;text-decoration:none}a:hover{text-decoration:underline}main{max-width:1120px;margin:auto;padding:0 24px 45px}.hero{padding:54px 0 30px}.kicker{color:#75dec3;font-weight:700;letter-spacing:.07em;font-size:14px;text-transform:uppercase}h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.06;letter-spacing:-.05em;margin:12px 0 18px;max-width:940px}h2{font-size:clamp(1.8rem,3.5vw,2.6rem);line-height:1.1;letter-spacing:-.04em;margin:0 0 8px}h3{margin:0 0 10px;font-size:1.1rem}p{color:#b6cac7;margin:0 0 16px}.hero p{max-width:850px;font-size:1.08rem}.notice{padding:12px 16px;background:#233637;border:1px solid #51756e;border-radius:9px;color:#cfe5df;font-size:14px}.section{padding:32px 0;border-top:1px solid #344c4d;scroll-margin-top:80px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:#16282f;border:1px solid #355454;border-radius:14px;padding:22px;min-width:0}.mini{font-size:14px;color:#a9bfbb}.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.controls label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:#cee2dc}.controls input,.controls select{background:#0f2026;border:1px solid #54716d;color:#fff;border-radius:7px;padding:11px;width:100%;font:inherit}.metric{border:1px solid #3e625c;background:#1d3939;border-radius:10px;padding:16px;margin-bottom:12px}.metric strong{font-size:2.4rem;line-height:1.1;color:#90e6cd;display:block}.metric span{font-size:14px;color:#c8e0da}.formula{font-family:ui-monospace,Consolas,monospace;font-size:14px;background:#0f2026;padding:14px;border-radius:8px;overflow-wrap:anywhere}.row{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}button{background:#75dec3;border:1px solid #75dec3;color:#102e2a;border-radius:8px;padding:10px 14px;cursor:pointer;font:inherit;font-weight:700}button.secondary{background:transparent;color:#deebe8;border-color:#52706b}button:hover{filter:brightness(1.1)}button:disabled{opacity:.42;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffc06e;outline-offset:3px}.status{font-size:14px;text-transform:uppercase;font-weight:700;color:#90e6cd}.status.off{color:#f5c484}.play-state{min-height:100px;display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px solid #3f5f5e;background:#0d2026;padding:20px;border-radius:12px;text-align:center}.play-state strong{font-size:1.6rem}.log{height:190px;background:#0e1e23;border:1px solid #345252;border-radius:8px;padding:10px 12px;overflow:auto;list-style:none;margin:0}.log li{padding:6px 0;border-bottom:1px solid #283f41;font-size:14px;color:#c8dfd9}.pick{display:block;padding:12px 0}.pick input{display:block;color:#a9bfbb;max-width:100%;margin-top:8px}.local-audio{max-width:100%;width:100%;margin-top:12px}.footer{padding:22px 0;border-top:1px solid #344c4d;font-size:14px;color:#a9bfbb}.selected{color:#90e6cd}.checks{display:grid;gap:8px;margin:16px 0}.checks div{display:flex;justify-content:space-between;border-bottom:1px solid #345252;padding-bottom:8px;gap:20px}.checks div span:last-child{font-weight:700;text-align:right}.wide{grid-column:1/-1}@media(max-width:720px){.grid{grid-template-columns:1fr}.panel{padding:16px}.hero{padding:32px 0 24px}nav{padding:12px 16px}main{padding:0 16px 30px}.wide{grid-column:auto}}@media(max-width:380px){.controls{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav><strong>oles<span style="color:#75dec3">.</span>engineer</strong><div><a href="#autoorder">AutoOrder</a> · <a href="#radio">Radio Player</a></div></nav></header>
+<main>
+<div class="hero"><div class="kicker">Business automation / Edge systems</div><h1>Автозамовлення та кероване аудіовідтворення</h1><p>Два інтерактивні сценарії з незалежною навчальною реалізацією, створеною спеціально для портфоліо.</p><div class="notice">Синтетична демонстрація: жодної реальної БД, операційного алгоритму, медіатеки, серверної адреси чи доступу до пристроїв. Працює локально у браузері.</div></div>
+<section class="section" id="autoorder">
+<h2>AutoOrder — система рекомендацій</h2><p>Змінюйте вигадані показники товару і спостерігайте, як формуємо умовну рекомендацію. Це ілюстративна формула для портфоліо, не модель виробничої системи.</p>
+<div class="grid">
+<div class="panel"><h3>Вхідні дані</h3><p class="mini">Демонстраційний товар</p><div class="controls">
+<label>Продажі за день, шт.<input type="number" id="sales" min="0" max="10000" step=".1" value="12"></label>
+<label>Покриття попиту, днів<input type="number" id="days" min="0" max="365" step="1" value="3"></label>
+<label>Поточний залишок, шт.<input type="number" id="stock" min="0" max="1000000" step="1" value="18"></label>
+<label>Резерв, шт.<input type="number" id="reserve" min="0" max="1000000" step="1" value="6"></label>
+<label>Попит / подія<select id="factor"><option value="1">Звичайний день ×1.0</option><option value="1.25">Підвищений попит ×1.25</option><option value="1.5">Пікова подія ×1.5</option></select></label>
+<label>Кратність упаковки, шт.<input type="number" id="pack" min="1" max="1000" step="1" value="6"></label>
+</div><button id="resetOrder" class="secondary">Повернути приклад</button></div>
+<div class="panel"><h3>Рекомендація</h3><div class="metric"><span>Запропоновано замовити</span><strong id="recommendResult" aria-live="polite">—</strong><span>штук · лише рекомендація</span></div><div class="checks"><div><span>Очікуваний попит</span><span id="demand">—</span></div><div><span>Цільовий запас</span><span id="target">—</span></div><div><span>Потреба до округлення</span><span id="need">—</span></div></div><p class="formula" id="formula"></p><p class="mini">Відправлення замовлень вимкнено. Потрібне окреме погодження оператора у реальному процесі.</p></div>
+</div></section>
+<section class="section" id="radio"><h2>Radio Player — edge audio</h2><p>Публічна симуляція автономного плеєра: відтворення локального кешу, втрата зв’язку, пріоритетні події та відновлення режиму. Немає справжніх сигналів, оголошень або систем безпеки.</p>
+<div class="grid">
+<div class="panel"><h3>Стан програвача</h3><div class="play-state" aria-live="polite"><span id="connection" class="status">ONLINE</span><strong id="playState">Готовий</strong><span id="playDetail" class="mini"></span></div><div class="row"><button id="play">Почати ефір</button><button class="secondary" id="pause">Зупинити</button><button class="secondary" id="net">Імітувати втрату зв’язку</button></div><div class="row"><button class="secondary" id="announcement">Пріоритетне повідомлення</button><button class="secondary" id="silence">Регламентна пауза</button><button class="secondary" id="resume">Завершити пріоритетний режим</button></div><div class="checks"><div><span>Локальний кеш</span><span>Доступний (тест)</span></div><div><span>Стан синхронізації</span><span id="sync">Синхронізовано</span></div></div></div>
+<div class="panel"><h3>Журнал подій</h3><ul class="log" id="log" aria-live="polite"></ul><label class="pick">Необов’язково: власний локальний аудіофайл<input id="audioFile" type="file" accept="audio/*"></label><p class="mini">Файл відкривається лише у вашому браузері, не завантажується на сервер і не включений до портфоліо.</p><audio id="audio" class="local-audio" controls preload="metadata"></audio><div id="audioInfo" class="mini"></div></div>
+</div></section>
+<div class="footer">Олесь · AI Infrastructure & DevOps • незалежна демонстрація принципів, а не виробнича система.</div>
+</main>
+<script id="business-model">
+function recommendation({sales,days,stock,reserve,factor,pack}){
+ const num=(v,min,max)=>{v=Number(v);return Number.isFinite(v)?Math.min(max,Math.max(min,v)):min};
+ sales=num(sales,0,10000);days=num(days,0,365);stock=num(stock,0,1000000);reserve=num(reserve,0,1000000);factor=num(factor,1,1.5);pack=Math.max(1,Math.floor(num(pack,1,1000)));
+ const demand=Math.ceil(sales*days*factor),target=demand+reserve,need=Math.max(0,target-stock);
+ return {demand,target,need,quantity:Math.ceil(need/pack)*pack,pack};
+}
+function nextState(state,action){
+ let s={...state};
+ switch(action){
+  case "start":s.playing=true;break;
+  case "stop":s.playing=false;break;
+  case "offline":s.online=false;break;
+  case "online":s.online=true;break;
+  case "announcement":if(!s.override)s.override="announcement";break;
+  case "silence":if(!s.override)s.override="silence";break;
+  case "resume":s.override=null;break;
+ }
+ return s;
+}
+function canPlay(s){return s.playing&&!s.override}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+const fields=["sales","days","stock","reserve","factor","pack"];
+function order(){
+ const v=Object.fromEntries(fields.map(id=>[id,$(id).value]));const r=recommendation(v);
+ $("recommendResult").textContent=r.quantity;$("demand").textContent=r.demand+" шт.";$("target").textContent=r.target+" шт.";$("need").textContent=r.need+" шт.";
+ $("formula").textContent="max(0, "+r.target+" − "+Math.min(1000000,Math.max(0,Number(v.stock)||0))+") → округлення до "+r.pack+" шт.";
+}
+fields.forEach(x=>$(x).addEventListener("input",order));$("resetOrder").onclick=()=>{[12,3,18,6,1,6].forEach((v,i)=>$(fields[i]).value=v);order()};order();
+let state={online:true,playing:false,override:null},objectUrl=null;const audio=$("audio");
+function log(text){const li=document.createElement("li");li.textContent=new Date().toLocaleTimeString("uk-UA")+" · "+text;$("log").prepend(li);if($("log").children.length>30)$("log").lastChild.remove()}
+const labels={start:"Ефір запущено",stop:"Ефір зупинено",offline:"Імітація втрати мережі — локальний кеш доступний",online:"Мережу відновлено (симуляція)",announcement:"Пріоритетне повідомлення — ефір призупинено",silence:"Регламентна пауза — ефір призупинено",resume:"Пріоритетний режим завершено"};
+function syncAudio(){if(!objectUrl)return;if(canPlay(state))audio.play().catch(()=>{$("audioInfo").textContent="Натисніть відтворення у плеєрі, якщо браузер заблокував автозапуск."});else audio.pause()}
+function show(){
+ $("connection").textContent=state.online?"ONLINE · тест":"OFFLINE · кеш";$("connection").className="status"+(state.online?"":" off");
+ $("playState").textContent=state.override==="announcement"?"Пріоритетне повідомлення":state.override==="silence"?"Регламентна пауза":state.playing?"Відтворення":"Зупинено";
+ $("playDetail").textContent=state.override?"Текстова симуляція, звуки не генеруються":state.playing?(state.online?"Плеєр готовий до синхронізації":"Локальний кеш — автономний режим"):"Очікування запуску";
+ $("net").textContent=state.online?"Імітувати втрату зв’язку":"Відновити зв’язок";$("sync").textContent=state.online?"Синхронізовано (демо)":"Очікує мережу";
+ $("play").disabled=state.playing;$("pause").disabled=!state.playing;$("announcement").disabled=!!state.override;$("silence").disabled=!!state.override;$("resume").disabled=!state.override;
+ audio.controls=!state.override;
+}
+function take(a){state=nextState(state,a);log(labels[a]);show();syncAudio()}
+$("play").onclick=()=>take("start");$("pause").onclick=()=>take("stop");$("net").onclick=()=>take(state.online?"offline":"online");$("announcement").onclick=()=>take("announcement");$("silence").onclick=()=>take("silence");$("resume").onclick=()=>take("resume");
+$("audioFile").onchange=()=>{let file=$("audioFile").files[0];if(!file)return;state=nextState(state,"stop");audio.pause();show();if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(file);audio.src=objectUrl;$("audioInfo").textContent="Локальний файл: "+file.name;log("Обрано локальний файл (не передано назовні)");syncAudio()};
+audio.addEventListener("play",()=>{if(state.override){audio.pause();return}if(!state.playing){state=nextState(state,"start");show();log("Запущено локальне аудіо")}});
+audio.addEventListener("pause",()=>{if(objectUrl&&!state.override&&state.playing&&!audio.ended){state=nextState(state,"stop");show();log("Локальне аудіо призупинено")}});
+audio.addEventListener("ended",()=>{state=nextState(state,"stop");show();log("Локальний файл завершено")});
+window.addEventListener("pagehide",()=>{if(objectUrl)URL.revokeObjectURL(objectUrl)});
+show();log("Лабораторний програвач готовий");
+</script>
+</body>
+</html>

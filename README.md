@@ -13,6 +13,8 @@ I build and operate infrastructure for distributed retail and manufacturing. My 
 | **Hermes infrastructure assistant** | Extended a self-hosted agent with infrastructure skills, monitoring integrations, and diagnostic workflows for Linux, Windows, and network devices. |
 | **BAF, SQL Server, and RDS** | Operated a clustered SQL Server environment, supported application and terminal services, and prepared isolated BAF and SQL test environments. |
 | **Branch networks and remote access** | Designed MikroTik VLAN, Wi-Fi, and routing setups. Rolled out an IT-only WireGuard pilot and diagnosed connectivity across offices and stores. |
+| **AutoOrder** | Supported ERP read-only integration, secure deployment, authentication and operational review of a replenishment recommendation application. |
+| **Radio Player** | Supported distributed audio playback, Linux/Raspberry Pi operations, timed pauses, and recovery and backup workflows. |
 
 ## Tooling
 
@@ -22,6 +24,6 @@ I build and operate infrastructure for distributed retail and manufacturing. My 
 
 ## Public AI Infrastructure & AIOps portfolio
 
-[**View Hermes integration, NOC, monitoring and incident-management demos**](aiops-portfolio/)
+[**View Hermes integration, NOC, AutoOrder and Radio Player demos**](aiops-portfolio/)
 
-Includes a synthetic browser demo, architecture notes, runnable Python examples and tests. No production data, internal code, credentials or configurations are included.
+Includes synthetic browser demos, architecture notes, runnable Python examples and tests, and business application case studies. No production data, internal code, credentials or configurations are included.

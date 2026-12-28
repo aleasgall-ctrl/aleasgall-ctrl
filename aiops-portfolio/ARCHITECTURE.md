@@ -57,6 +57,10 @@ flowchart LR
 
 **Сценарій для перевірки:** `python lab.py`; 9 unit tests у `test_lab.py`.
 
+## Business automation & edge audio
+
+Окремі концептуальні схеми та межі реалізації: [AutoOrder і Radio Player](BUSINESS-APPS.md). Інтерактивна незалежна навчальна модель: [business-apps.html](business-apps.html).
+
 ## Production considerations — не частина синтетичного коду
 
 - Транзакційне сховище та стійка outbox-черга; повтори доставки й ідемпотентність.
