@@ -7,7 +7,7 @@ I design and integrate AI-assisted infrastructure operations, observability, inc
 
 > Публічна демонстраційна версія. **Усі приклади та пристрої вигадані.** Тут немає коду, конфігурацій, адрес, журналів, облікових даних, реєстрів або метрик реальної компанії. Закрита інфраструктура та репозиторії не підключені.
 
-## Вибрані напрями роботи / Selected work
+## Мої інженерні розробки / Selected engineering projects
 
 | Проєкт | Що демонструє |
 | --- | --- |
@@ -15,8 +15,8 @@ I design and integrate AI-assisted infrastructure operations, observability, inc
 | **Unified NOC** | Централізований read-only огляд стану інфраструктури, реєстр об'єктів, історія інцидентів та підтримка стану UNKNOWN. |
 | **Incident Gateway** | Нормалізація сигналів, кореляція на рівні об'єкта, дедуплікація, життєвий цикл інциденту, черга повідомлень і стабільне відновлення. |
 | **Infrastructure automation** | Інвентаризація, health checks, діагностичні runbooks, контрольоване відновлення та перевірка результату. |
-| **[AutoOrder — replenishment recommendations](BUSINESS-APPS.md#autoorder--replenishment-recommendation-system)** | Рекомендації на основі продажів, залишків і календаря; FastAPI/PostgreSQL, read-only ERP. Мій внесок — інфраструктура, інтеграція доступу, супровід та аудит. |
-| **[Radio Player — centrally managed edge audio](BUSINESS-APPS.md#radio-player--centrally-managed-edge-audio)** | Центральна медіасітка, локальний кеш, Raspberry Pi, mpv, пріоритетні події й телеметрія. Мій внесок — відновлення відтворення, конфігурація та операційна підтримка. |
+| **[AutoOrder — replenishment recommendations](BUSINESS-APPS.md#autoorder--replenishment-recommendation-system)** | Рекомендації на основі продажів, залишків і календаря; FastAPI/PostgreSQL, read-only ERP. **Моя розробка:** інженерна інтеграція, інфраструктура, захищений доступ, розгортання та аудит. |
+| **[Radio Player — centrally managed edge audio](BUSINESS-APPS.md#radio-player--centrally-managed-edge-audio)** | Центральна медіасітка, локальний кеш, Raspberry Pi, mpv, пріоритетні події й телеметрія. **Моя розробка:** налаштування автономного програвача, регламентні паузи, відновлення відтворення та резервування. |
 
 ## Як оцінити роботу / Try the portfolio
 

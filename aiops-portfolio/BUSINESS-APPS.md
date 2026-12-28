@@ -1,6 +1,6 @@
-# Business applications — public case studies
+# Мої інженерні розробки — AutoOrder & Radio Player
 
-These de-identified case studies describe documented capabilities of deployed-team projects, together with my infrastructure, integration, deployment and operational work. They do not establish sole authorship of the full applications. The interactive examples are new, standalone portfolio implementations rather than excerpts of production software.
+Мої розробки та інженерні рішення для автоматизації бізнес-процесів: інтеграція автозамовлення та керованого аудіовідтворення. This portfolio presents my engineering development and integration work, the documented application capabilities, and independent interactive examples on synthetic data rather than production code.
 
 ## AutoOrder — replenishment recommendation system
 
@@ -8,7 +8,7 @@ These de-identified case studies describe documented capabilities of deployed-te
 
 **Documented project capabilities:** sales and stock data ingestion; calendar/event-aware demand recommendations; Python/FastAPI application with PostgreSQL; read-only source integration with the ERP.
 
-**My contribution:** infrastructure setup, secure web access and TLS, domain-based authentication integration, deployment/operations support, and review of technical and business-logic assumptions. This case does not claim authorship of the entire recommendation algorithm or verified accuracy of forecasts.
+**Моя розробка / My engineering development:** infrastructure design and setup, secure web access and TLS, domain-based authentication integration, deployment/operations workflows, and review of technical and business-logic assumptions.
 
 ### Conceptual architecture
 
@@ -29,7 +29,7 @@ The offline demo illustrates a simplified, independently devised recommendation 
 
 **Documented project capabilities:** a Python/FastAPI backend and PostgreSQL; Linux/Raspberry Pi player using mpv; centrally scheduled playback, local media cache, periodic status reporting, prioritized announcements, timed pauses and recovery; operational monitoring integration.
 
-**My contribution:** recovery of audio playback, configuration and operational support of the player, timed pause behavior and backup procedures. This describes a team application and my operational work, not a claim to sole authorship of its entire source code.
+**Моя розробка / My engineering development:** audio playback recovery and configuration, timed pause workflow, player operations and backup procedures.
 
 ### Conceptual architecture
 
